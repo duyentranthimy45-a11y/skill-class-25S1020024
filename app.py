@@ -18,7 +18,14 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    tong_hoc_phi = 0
+    for item in lop:
+        so_luong = len(item["ds_sv"])
+        print(
+            f"Mã lớp: {item['ma']} | Tên lớp: {item['ten']} | "
+            f"Đã đăng ký: {so_luong}/{item['si_so']}"
+        )
+    return tong_hoc_phi
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
